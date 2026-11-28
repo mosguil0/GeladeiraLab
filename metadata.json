@@ -1,0 +1,6 @@
+{
+  "name": "GeladeiraLab",
+  "description": "Painel pessoal de pesquisa técnica, avaliação de critérios e comparação de geladeiras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
